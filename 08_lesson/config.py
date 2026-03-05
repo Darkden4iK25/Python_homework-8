@@ -1,6 +1,6 @@
 """Конфигурационные данные для API‑тестов."""
 
-BASE_URL = 'https://app.yougile.com'  # Замените на актуальный URL
+BASE_URL = 'https://ru.yougile.com/api-v2'  # Замените на актуальный URL
 API_PREFIX = '/api-v2'
 
 # Данные для авторизации (заполните перед запуском тестов)
@@ -12,5 +12,6 @@ HEADERS = {
     'Content-Type': 'application/json',
     'Authorization': f'Bearer {API_TOKEN}'
 }
+
 
 

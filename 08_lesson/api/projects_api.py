@@ -1,7 +1,6 @@
 """Модуль для работы с API проектов Yougile."""
 
 import requests
-from config import BASE_URL, API_PREFIX, HEADERS
 
 
 class ProjectsAPI:
