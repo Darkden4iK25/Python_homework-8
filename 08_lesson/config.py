@@ -4,8 +4,8 @@ BASE_URL = 'https://app.yougile.com'  # Замените на актуальны
 API_PREFIX = '/api-v2'
 
 # Данные для авторизации (заполните перед запуском тестов)
-API_TOKEN = ''  # Укажите ваш API‑токен
-COMPANY_ID = ''  # Укажите ID компании
+API_TOKEN = '1JBOZPbU5nSdfVhEK+3XsHVOHjQ1vYjSScbnwSX6O1+mCNyZvZSLlhoCEWsq0ia-'  # Укажите ваш API‑токен
+COMPANY_ID = '16c841cb-6acd-4511-9715-55d765f09d65'  # Укажите ID компании
 
 # Заголовки для запросов
 HEADERS = {
@@ -14,8 +14,3 @@ HEADERS = {
 }
 
 
-Что нужно заполнить наставнику:
-
-API_TOKEN — ваш API‑токен Yougile;
-
-COMPANY_ID — ID вашей компании в Yougile.
