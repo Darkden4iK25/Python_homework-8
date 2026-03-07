@@ -7,7 +7,7 @@ class YougileAPIClient:
         # В реальном проекте токен нужно брать из переменных окружения
         self.session.headers.update({
             "Content-Type": "application/json",
-            "Authorization": "Bearer VMopF8GZDvUOIyG3YqE1sZvMrnh3GAKOdzj3tiaDEujNVoRsin5NE9XHtzTvei3K"  # Замените на реальный токен
+            "Authorization": "Bearer bpUgJHcJL0Pz22BjYLMipC3BQwwMn8mbphcT1Mz8+iuumR+H8aaPUOAJXSPNhqFj"  # Замените на реальный токен
         })
 
     def create_project(self, data):
